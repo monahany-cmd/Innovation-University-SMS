@@ -2,8 +2,7 @@ Innovation University - Student Management System (C++)
 Data Structures & Algorithms Project
 
 GitHub Repository (PUBLIC):
->>> PASTE YOUR REPO LINK HERE AFTER CREATING IT <<<
-Example:  https://github.com/<your-username>/Innovation-University-SMS
+https://github.com/monahany-cmd/Innovation-University-SMS
 
 Team:
   Mona Hany Abdelhamid        - 25030093
